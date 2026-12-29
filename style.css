@@ -1,0 +1,97 @@
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+}
+
+/* Heading */
+h1, h3 {
+    text-align: center;
+}
+h2 {
+            color: #173B65;
+            text-align: center;
+        }
+
+/* Header */
+header {
+    background-color: #173B65;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Menu */
+nav {
+    background-color: #26384B;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Menu Links */
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+/* Welcome Part */
+#welcome {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border: 1px solid #cccccc;
+    text-align: center;
+}
+
+/* Courses Part */
+.courses {
+    padding: 20px;
+}
+
+/* Course Arrangement */
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Course Information */
+.course-container div {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #173B65;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* For Mobile Screen */
+@media screen and (max-width: 600px) {
+    body{
+        background-color: darkolivegreen;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-container div {
+        width: 80%;
+    }
+
+    nav a {
+        display: block;
+        padding: 10px;
+    }
+
+}
